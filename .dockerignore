@@ -1,5 +1,32 @@
-node_modules
-**/__pycache__
-**/.pytest_cache
+# Version control & secrets
+.git
+.gitignore
+.github
+.env
+.env.*
+!.env.example
+
+# Tests & caches
+backend/spec
+backend/pytest.ini
 backend/.venv
 backend/src/static
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+**/.ruff_cache
+client/node_modules
+node_modules
+
+# Documentation & local artifacts
+*.md
+*.pdf
+LICENSE
+*.exe
+charts
+scripts
+kind-*.yaml
+GKE-*.yaml
+compose.yaml
+compose-*.yml
+Dockerfile-single*
